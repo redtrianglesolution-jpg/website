@@ -2,76 +2,1206 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#181818" />
-    <title>Red Triangle Solutions</title>
-    <meta name="description" content="Red Triangle Solutions: trained chat teams for creators and agencies, covered around the clock." />
-    <link rel="icon" href="favicon.svg" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Red Triangle Solutions · Chatting agency for creators</title>
+    <meta name="description" content="RTS runs your DMs on OnlyFans, Fansly and Fanvue: real chatters trained on your voice, notes on every fan, weekly numbers that match your payouts." />
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:title" content="Red Triangle Solutions" />
+    <meta property="og:description" content="We run your DMs. You get paid. Chatting agency for creators and agencies." />
+    <meta property="og:url" content="https://redtrianglesolution.com/" />
+    <link rel="canonical" href="https://redtrianglesolution.com/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
-    <style>
-      :root { --bg: #181818; --panel: #1d1d1d; --line: #303030; --muted: #969696; --text: #fff; --red: #da291c; }
-      * { box-sizing: border-box; }
-      html, body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, -apple-system, system-ui, sans-serif; }
-      a { color: inherit; }
-      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-      header { display: flex; justify-content: space-between; align-items: center; padding: 26px 0; border-bottom: 1px solid var(--line); }
-      .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 2.4px; font-size: 13px; text-decoration: none; }
-      .brand b { color: var(--red); font-size: 20px; }
-      .brand span { color: var(--muted); font-weight: 500; }
-      .signin { font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; text-decoration: none; color: var(--muted); border: 1px solid var(--line); padding: 10px 14px; }
-      .signin:hover { color: #fff; border-color: var(--red); }
-      .hero { padding: 110px 0 90px; border-bottom: 1px solid var(--line); }
-      .kicker { font-size: 11px; letter-spacing: 2.4px; text-transform: uppercase; color: var(--red); font-weight: 600; margin: 0 0 22px; }
-      h1 { font-size: clamp(38px, 7vw, 76px); line-height: 1.02; letter-spacing: -0.03em; margin: 0 0 26px; max-width: 14ch; }
-      .lead { font-size: clamp(16px, 2vw, 19px); line-height: 1.6; color: #cfcfcf; max-width: 46ch; margin: 0 0 38px; }
-      .cta { display: flex; gap: 12px; flex-wrap: wrap; }
-      .btn { display: inline-block; padding: 15px 22px; font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; text-decoration: none; border: 1px solid var(--line); }
-      .btn.red { background: var(--red); border-color: var(--red); }
-      .btn.red:hover { background: #b01e0a; }
-      .btn:not(.red):hover { border-color: #fff; }
-      .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-bottom: 1px solid var(--line); }
-      .grid div { padding: 40px 28px 44px 0; }
-      .grid div + div { padding-left: 28px; border-left: 1px solid var(--line); }
-      .grid h2 { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; font-weight: 600; }
-      .grid p { margin: 0; font-size: 17px; line-height: 1.5; }
-      .join { padding: 70px 0; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
-      .join h2 { font-size: clamp(24px, 3.4vw, 34px); margin: 0 0 8px; letter-spacing: -0.02em; }
-      .join p { margin: 0; color: var(--muted); }
-      footer { padding: 28px 0 40px; font-size: 11px; letter-spacing: 1.6px; text-transform: uppercase; color: #666; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-      @media (max-width: 720px) {
-        .hero { padding: 70px 0 60px; }
-        .grid { grid-template-columns: 1fr; }
-        .grid div, .grid div + div { padding: 28px 0; border-left: 0; }
-        .grid div + div { border-top: 1px solid var(--line); }
-      }
-    </style>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" />
+<style>
+
+/* RTS public site (redtrianglesolution.com). Source: rts-inhouse/website/.
+   Pure black canvas, white type, uppercase condensed DIN-style display with wide tracking,
+   one ghost pill CTA per band, hairlines instead of cards, no glows/shadows/gradients.
+   RTS red appears only in the logo mark. The hero starfield stands in for photography. */
+:root {
+  color-scheme: dark;
+  /* colors */
+  --bg: #000000;            /* canvas-night */
+  --soft: #0a0a0a;          /* canvas-night-soft */
+  --hair: #3a3a3f;          /* hairline-on-dark */
+  --text: #ffffff;          /* on-primary */
+  --mute: #f0f0fa;          /* on-primary-mute */
+  --dim: #9a9aa3;           /* helper text */
+  --cool: #f0f0fa;          /* canvas-cool, ghost hover fill */
+  --ink: #000000;
+  --brand: #e8261f;         /* RTS logo mark only */
+  --amber: #f0c27b;         /* example-data warnings only */
+  --green: #8fd9b4;         /* admin tier chips only */
+  /* aliases kept for admin.css */
+  --panel: #0a0a0a; --panel2: #111114; --line: #3a3a3f; --line2: #4a4a50; --muted: #c9c9d2; --faint: #8a8a92; --radius: 4px;
+  /* type */
+  --display: "Barlow Semi Condensed", "D-DIN", "Arial Narrow", Arial, Verdana, sans-serif;
+  --body: "Barlow", "D-DIN", Arial, Verdana, sans-serif;
+  --d-xxl: 80px; --d-xl: 60px; --d-lg: 48px;
+  /* space */
+  --s-xs: 8px; --s-sm: 12px; --s-md: 16px; --s-lg: 18px; --s-xl: 24px; --s-xxl: 32px; --s-huge: 48px;
+  --pill: 32px;
+  --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+  --gutter-l: max(24px, env(safe-area-inset-left, 0px));
+  --gutter-r: max(24px, env(safe-area-inset-right, 0px));
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.32px;
+  interpolate-size: allow-keywords;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; background: var(--bg); overflow-x: clip; }
+body { margin: 0; background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+body.no-scroll { overflow: hidden; }
+h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; letter-spacing: inherit; }
+:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+[hidden] { display: none !important; }
+.wrap { width: 100%; max-width: 1248px; margin-inline: auto; padding-left: var(--gutter-l); padding-right: var(--gutter-r); }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--text); color: var(--ink); padding: 8px 12px; z-index: 50; }
+.skip:focus { left: 16px; }
+
+/* ---------- type ---------- */
+.caps, .eyebrow, .kicker { font-size: 12px; font-weight: 500; line-height: 2; letter-spacing: 0.96px; text-transform: uppercase; }
+h1 { font-family: var(--display); font-weight: 700; font-size: var(--d-xxl); line-height: 0.95; letter-spacing: 1.6px; text-transform: uppercase; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--mute); }
+h2 { font-family: var(--display); font-weight: 700; font-size: var(--d-xl); line-height: 1.05; letter-spacing: 1.2px; text-transform: uppercase; text-wrap: balance; }
+h3 { font-family: var(--display); font-weight: 700; font-size: 24px; line-height: 1.15; letter-spacing: 0.96px; text-transform: uppercase; }
+.eyebrow { color: var(--dim); margin-bottom: var(--s-md); }
+.lede, .sub { font-size: 16px; line-height: 1.7; color: var(--mute); }
+.small, .fine { font-size: 13px; line-height: 1.5; letter-spacing: 0; color: var(--dim); }
+.head { margin-bottom: var(--s-huge); max-width: 900px; }
+.text-link { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.96px; text-transform: uppercase; color: var(--text); text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 6px; transition: text-decoration-color 0.2s; min-height: 44px; }
+.text-link:hover { text-decoration-color: var(--text); }
+.demo-flag { display: inline-block; margin-top: var(--s-md); padding: 4px 10px; border: 1px solid var(--amber); border-radius: 4px; color: var(--amber); font-size: 12px; letter-spacing: 0.96px; text-transform: uppercase; }
+.example { display: inline-block; padding: 1px 7px; border: 1px solid var(--amber); border-radius: 4px; color: var(--amber); font-size: 10.5px; font-weight: 600; letter-spacing: 0.96px; text-transform: uppercase; }
+
+/* ---------- buttons: the ghost pill ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 18px 24px; border: 1px solid var(--text); border-radius: var(--pill); background: transparent; color: var(--text); font-family: var(--body); font-size: 13px; font-weight: 700; line-height: 0.94; letter-spacing: 1.17px; text-transform: uppercase; white-space: nowrap; cursor: pointer; transition: background 0.25s var(--ease), color 0.25s var(--ease); }
+.btn:hover { background: var(--cool); color: var(--ink); }
+.btn:hover .tg-ico { fill: var(--ink); }
+.btn:disabled { opacity: 0.5; cursor: progress; }
+.btn-sm { min-height: 40px; padding: 12px 18px; }
+.btn-ghost { border-color: var(--hair); }
+.btn-ghost:hover { border-color: var(--cool); }
+.btn-block { width: 100%; }
+.tg-ico { width: 18px; height: 18px; flex: none; fill: var(--text); transition: fill 0.25s; }
+.tg-icon { width: 40px; padding: 0; }
+
+/* ---------- nav: overlay, caps ---------- */
+.top { position: sticky; top: 0; z-index: 20; transition: background 0.3s, border-color 0.3s; border-bottom: 1px solid transparent; }
+.top.scrolled { background: var(--bg); border-color: #1a1a1d; }
+.top-in { display: flex; align-items: center; gap: var(--s-xxl); height: 80px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: 1.6px; text-transform: uppercase; white-space: nowrap; }
+.mark { width: 32px; height: 27px; fill: var(--brand); flex: none; }
+.nav { display: flex; gap: var(--s-xxl); margin-left: auto; }
+.nav a { position: relative; font-size: 13px; font-weight: 700; letter-spacing: 1.17px; text-transform: uppercase; color: var(--mute); padding-block: 8px; transition: color 0.2s; }
+.nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--text); transform: scaleX(0); transform-origin: left; transition: transform 0.35s var(--ease); }
+.nav a:hover, .nav a.active { color: var(--text); }
+.nav a:hover::after, .nav a.active::after { transform: scaleX(1); }
+.top-cta { margin-left: 0; }
+.menu-btn { display: none; position: relative; width: 48px; height: 48px; margin-left: auto; border: 1px solid var(--hair); border-radius: var(--pill); background: transparent; cursor: pointer; }
+.menu-btn span { position: absolute; left: 15px; right: 15px; height: 1.5px; background: var(--text); transition: transform 0.35s var(--ease), top 0.35s var(--ease); }
+.menu-btn span:first-child { top: 19px; }
+.menu-btn span:last-child { top: 27px; }
+.top.open .menu-btn span:first-child { top: 23px; transform: rotate(45deg); }
+.top.open .menu-btn span:last-child { top: 23px; transform: rotate(-45deg); }
+.mobile-nav { display: none; }
+
+/* =====================================================================
+   HERO — logo over a live starfield
+   ===================================================================== */
+.hero { position: relative; isolation: isolate; overflow: hidden; min-height: 100svh; margin-top: -80px; padding-block: 112px 88px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--s-xl); text-align: center; }
+canvas.space { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; display: block; }
+.logo-scene { --rx: 0deg; --ry: 0deg; --sp: 0; position: relative; width: clamp(140px, min(22vw, 26vh), 230px); aspect-ratio: 1.2; transform: translateY(calc(var(--sp) * -60px)); opacity: calc(1 - var(--sp) * 0.8); }
+.logo-float { position: absolute; inset: 0; display: grid; place-items: center; animation: float 12s ease-in-out infinite; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+.logo { width: 100%; overflow: visible; transform: perspective(800px) rotateX(var(--rx)) rotateY(var(--ry)); animation: logoIn 1.4s 0.15s var(--ease) both; }
+@keyframes logoIn { from { opacity: 0; scale: 0.92; } to { opacity: 1; scale: 1; } }
+.logo-fill { fill: var(--brand); }
+.logo-trace { fill: none; stroke: var(--text); stroke-width: 0.8; stroke-linejoin: round; stroke-dasharray: 60 940; stroke-dashoffset: 1000; opacity: 0.35; animation: trace 9s linear infinite; }
+@keyframes trace { to { stroke-dashoffset: 0; } }
+.hero-copy { display: grid; justify-items: center; gap: var(--s-xl); }
+.kicker { color: var(--dim); }
+.hero h1 { max-width: 18ch; }
+.hero .lede { max-width: 44ch; }
+.cta-row { display: flex; flex-direction: column; align-items: center; gap: var(--s-sm); margin-top: var(--s-xs); }
+.platforms { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--s-sm) var(--s-xxl); padding-top: var(--s-xl); border-top: 1px solid #1a1a1d; margin-top: var(--s-xs); }
+.pf { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: 1.17px; text-transform: uppercase; color: var(--dim); transition: color 0.2s; }
+.pf:hover { color: var(--text); }
+.pf svg { width: 18px; height: 18px; fill: currentColor; }
+.scroll-cue { position: absolute; bottom: 24px; left: 50%; translate: -50% 0; display: grid; justify-items: center; gap: 6px; width: 44px; height: 44px; }
+.scroll-cue span { width: 1px; height: 36px; background: linear-gradient(var(--text), transparent); animation: cue 2.4s ease-in-out infinite; transform-origin: top; }
+@keyframes cue { 0% { transform: scaleY(0); opacity: 1; } 60% { transform: scaleY(1); opacity: 1; } 100% { transform: scaleY(1); opacity: 0; } }
+
+/* hero entrance */
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.motion .kicker { animation: rise 0.8s 0.5s var(--ease) both; }
+.motion .lede { animation: rise 0.8s 1s var(--ease) both; }
+.motion .cta-row { animation: rise 0.8s 1.15s var(--ease) both; }
+.motion .platforms { animation: rise 0.8s 1.3s var(--ease) both; }
+.motion .scroll-cue { animation: fadeIn 1s 1.8s both; }
+h1.split .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.06em; margin-bottom: -0.06em; }
+h1.split .w > span { display: inline-block; transform: translateY(105%); animation: wordUp 0.9s var(--ease) forwards; animation-delay: calc(0.6s + var(--i) * 0.07s); }
+@keyframes wordUp { to { transform: none; } }
+
+/* =====================================================================
+   BANDS
+   ===================================================================== */
+.section { position: relative; padding-block: 128px; border-top: 1px solid #141417; }
+#fix, #how { min-height: 100svh; display: flex; align-items: center; }
+#fix > .wrap, #how > .wrap { width: 100%; }
+
+/* why us: hairline columns */
+.fixes { display: grid; grid-template-columns: repeat(4, 1fr); }
+.fixes li { display: grid; align-content: start; gap: var(--s-md); padding: var(--s-xl) var(--s-xl) var(--s-xl) 0; border-top: 1px solid var(--hair); transition: border-color 0.3s; }
+.fixes li + li { padding-left: var(--s-xl); border-left: 1px solid #141417; }
+.fixes li:hover { border-top-color: var(--text); }
+.fixes .n { font-size: 12px; font-weight: 600; letter-spacing: 0.96px; color: var(--dim); }
+.prob { font-size: 13px; letter-spacing: 0.32px; color: var(--dim); text-decoration: line-through; text-decoration-color: #5a5a5f; }
+.sol { font-family: var(--display); font-size: 26px; font-weight: 700; line-height: 1.1; letter-spacing: 0.96px; text-transform: uppercase; }
+
+/* results */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--hair); margin-bottom: var(--s-huge); }
+.stat { display: grid; gap: var(--s-xs); align-content: start; padding: var(--s-xl) var(--s-xl) var(--s-xl) 0; }
+.stat + .stat { padding-left: var(--s-xl); border-left: 1px solid #141417; }
+.stat b { font-family: var(--display); font-size: var(--d-xl); font-weight: 700; line-height: 1; letter-spacing: 1.2px; font-variant-numeric: tabular-nums; }
+.stat span { font-size: 12px; letter-spacing: 0.96px; text-transform: uppercase; color: var(--dim); }
+.cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-md); }
+.case { display: flex; flex-direction: column; gap: var(--s-xl); padding: var(--s-xl); min-width: 0; background: var(--soft); border: 1px solid var(--hair); border-radius: 4px; }
+.case-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-xs); }
+.case-tag { margin-right: auto; font-size: 12px; font-weight: 600; letter-spacing: 0.96px; text-transform: uppercase; }
+.pf-pill { padding: 2px 10px; border: 1px solid var(--hair); border-radius: var(--pill); font-size: 11px; font-weight: 600; letter-spacing: 0.96px; text-transform: uppercase; color: var(--dim); }
+.case-big { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.case-big b { font-family: var(--display); font-size: var(--d-lg); font-weight: 700; line-height: 1; letter-spacing: 0.96px; font-variant-numeric: tabular-nums; }
+.case-big span { flex-basis: 100%; order: 3; font-size: 12px; letter-spacing: 0.96px; text-transform: uppercase; color: var(--dim); }
+.growth { font-style: normal; font-size: 13px; font-weight: 700; letter-spacing: 1.17px; color: var(--text); }
+.bars { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--s-xs); height: 140px; }
+.bar { display: grid; grid-template-rows: 1fr auto; gap: 6px; height: 100%; min-width: 0; text-align: center; }
+.bar-col { display: flex; flex-direction: column; justify-content: flex-end; min-height: 0; }
+.bar i { display: block; height: calc(var(--h) * 82%); min-height: 3px; background: var(--hair); border-radius: 2px 2px 0 0; transform: scaleY(0); transform-origin: bottom; transition: transform 0.9s calc(var(--k) * 0.12s + 0.2s) var(--ease); }
+.bar.last i { background: var(--text); }
+.bar-v { margin-bottom: 6px; font-size: 11px; letter-spacing: 0.32px; color: var(--dim); font-variant-numeric: tabular-nums; opacity: 0; transition: opacity 0.4s calc(var(--k) * 0.12s + 0.8s); }
+.bar.last .bar-v { color: var(--text); font-weight: 700; }
+.bar-l { font-size: 10.5px; letter-spacing: 0.96px; text-transform: uppercase; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.case.in .bar i { transform: none; }
+.case.in .bar-v { opacity: 1; }
+.case-foot { margin-top: auto; padding-top: var(--s-md); border-top: 1px solid var(--hair); font-size: 13px; letter-spacing: 0; color: var(--dim); }
+
+/* reviews */
+.quotes { overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.quotes-track { display: flex; width: max-content; }
+.quotes-track.scrolling { animation: marquee var(--dur, 50s) linear infinite; }
+.quotes:hover .quotes-track { animation-play-state: paused; }
+.quotes-set { display: flex; gap: var(--s-md); padding-right: var(--s-md); }
+.quotes-track:not(.scrolling) { width: auto; max-width: 1248px; margin-inline: auto; padding-left: var(--gutter-l); padding-right: var(--gutter-r); }
+.quotes-track:not(.scrolling) .quotes-set { flex-wrap: wrap; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+.quote { position: relative; flex: none; width: min(380px, 82vw); display: flex; flex-direction: column; gap: var(--s-xl); padding: var(--s-xl); background: var(--soft); border: 1px solid var(--hair); border-radius: 4px; }
+.quote blockquote { font-size: 16px; line-height: 1.7; color: var(--mute); }
+.quote figcaption { display: flex; align-items: center; gap: var(--s-sm); margin-top: auto; padding-top: var(--s-md); border-top: 1px solid var(--hair); }
+.avatar { display: grid; place-items: center; width: 36px; height: 36px; flex: none; border: 1px solid var(--hair); border-radius: 50%; font-family: var(--display); font-weight: 700; }
+.who-q { display: grid; margin-right: auto; font-size: 12px; letter-spacing: 0.96px; text-transform: uppercase; }
+.who-q span { color: var(--dim); }
+.quote .example { position: absolute; top: var(--s-xl); right: var(--s-xl); }
+
+/* how it works: numbered hairline columns */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); }
+.steps li { display: grid; align-content: start; gap: var(--s-sm); padding: var(--s-xl) var(--s-xl) var(--s-xl) 0; border-top: 1px solid var(--hair); transition: border-color 0.3s; }
+.steps li + li { padding-left: var(--s-xl); border-left: 1px solid #141417; }
+.steps li:hover, .steps li.lit { border-top-color: var(--text); }
+.step-n { font-family: var(--display); font-size: var(--d-xl); font-weight: 700; line-height: 1; letter-spacing: 1.2px; color: var(--text); }
+.steps p { max-width: 32ch; font-size: 16px; line-height: 1.7; color: var(--mute); }
+.rules { display: flex; flex-wrap: wrap; gap: var(--s-xs); margin-top: var(--s-huge); }
+.rules li { padding: 10px 16px; border: 1px solid var(--hair); border-radius: var(--pill); font-size: 12px; font-weight: 600; letter-spacing: 0.96px; text-transform: uppercase; color: var(--mute); }
+
+/* FAQ: hairline rows */
+.faq-wrap { max-width: 960px; }
+.faq details { border-top: 1px solid var(--hair); }
+.faq details:last-child { border-bottom: 1px solid var(--hair); }
+.faq summary { display: flex; justify-content: space-between; align-items: center; gap: var(--s-md); min-height: 64px; padding: var(--s-lg) 0; cursor: pointer; list-style: none; font-family: var(--display); font-size: 22px; font-weight: 700; letter-spacing: 0.96px; text-transform: uppercase; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: ""; flex: none; width: 12px; height: 12px; background: linear-gradient(var(--text), var(--text)) center / 12px 1.5px no-repeat, linear-gradient(var(--text), var(--text)) center / 1.5px 12px no-repeat; transition: transform 0.3s var(--ease); }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { max-width: 64ch; padding-bottom: var(--s-xl); font-size: 16px; line-height: 1.7; color: var(--mute); }
+.faq details::details-content { height: 0; overflow: clip; transition: height 0.4s var(--ease), content-visibility 0.4s allow-discrete; }
+.faq details[open]::details-content { height: auto; }
+
+/* booking form */
+.apply-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; align-items: start; }
+.apply-copy { position: sticky; top: 112px; display: grid; justify-items: start; gap: var(--s-md); min-width: 0; }
+.apply-copy .eyebrow { margin-bottom: 0; }
+.apply-copy .btn { margin-top: var(--s-xs); }
+.form, .done { min-width: 0; padding: var(--s-xxl); background: var(--soft); border: 1px solid var(--hair); border-radius: 4px; }
+.row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-md); }
+.field { display: grid; gap: 8px; margin-bottom: var(--s-lg); min-width: 0; font-size: 12px; font-weight: 500; letter-spacing: 0.96px; text-transform: uppercase; color: var(--dim); }
+.field i { font-style: normal; text-transform: none; letter-spacing: 0.32px; }
+.field input, .field select, .field textarea { width: 100%; min-height: 48px; padding: 12px 16px; border: 1px solid #e0e0e8; border-radius: 4px; background: #ffffff; color: var(--ink); font-family: var(--body); font-size: 16px; letter-spacing: 0.32px; text-transform: none; transition: box-shadow 0.15s; }
+.field textarea { min-height: 96px; resize: vertical; }
+.field select { appearance: none; padding-right: 40px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%235a5a5f' stroke-width='1.6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; background-size: 12px; }
+.field input::placeholder, .field textarea::placeholder { color: #8a8a92; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--text); }
+.invalid { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px #ff5a52 !important; }
+.hint { margin: -10px 0 var(--s-lg); font-size: 13px; letter-spacing: 0; color: var(--dim); }
+.err { font-size: 13px; letter-spacing: 0; text-transform: none; color: #ff7a72; }
+.err:empty { display: none; }
+.check { display: flex; gap: var(--s-sm); align-items: flex-start; margin: var(--s-xs) 0; cursor: pointer; font-size: 14px; line-height: 1.5; color: var(--mute); }
+.check input { width: 20px; height: 20px; flex: none; margin-top: 1px; accent-color: #ffffff; }
+.form .btn-block { margin-top: var(--s-md); }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form-status { min-height: 1em; margin-top: var(--s-sm); text-align: center; font-size: 13px; color: var(--dim); }
+.form-status.bad { color: #ff7a72; }
+.done { display: grid; justify-items: center; gap: var(--s-md); padding: 72px var(--s-xxl); text-align: center; animation: rise 0.7s var(--ease) both; }
+.done svg { width: 56px; height: 56px; color: var(--text); }
+.done svg circle { stroke-dasharray: 170; stroke-dashoffset: 170; animation: draw 0.9s 0.1s var(--ease) forwards; }
+.done svg path { stroke-dasharray: 50; stroke-dashoffset: 50; animation: draw 0.5s 0.8s var(--ease) forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+.done h3 { font-size: 32px; }
+.done p { color: var(--mute); }
+
+/* footer */
+.foot { padding-block: var(--s-xxl); border-top: 1px solid #141417; font-size: 13px; color: var(--dim); }
+.foot-in { display: grid; grid-template-columns: auto 1fr auto auto auto; gap: var(--s-xxl); align-items: center; }
+.foot-links { display: flex; gap: var(--s-xl); font-size: 12px; font-weight: 600; letter-spacing: 0.96px; text-transform: uppercase; }
+.foot-links a { color: var(--text); text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 6px; }
+.foot-links a:hover { text-decoration-color: var(--text); }
+.foot .brand { color: var(--text); font-size: 14px; }
+.foot .mark { width: 24px; height: 20px; }
+.foot-tg { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.96px; text-transform: uppercase; color: var(--text); }
+.foot-tg .tg-ico { width: 16px; height: 16px; }
+.copy { font-size: 12px; letter-spacing: 0.96px; text-transform: uppercase; }
+
+/* mobile CTA dock */
+.dock { display: none; }
+
+/* scroll reveals */
+.motion .rv { opacity: 0; transform: translateY(24px); transition: opacity 0.9s var(--ease) var(--d, 0ms), transform 0.9s var(--ease) var(--d, 0ms), border-color 0.3s; }
+.motion .rv.in { opacity: 1; transform: none; }
+
+/* =====================================================================
+   RESPONSIVE — display stair-steps 80 → 60 → 48 → 40
+   ===================================================================== */
+@media (max-width: 1279px) {
+  .nav { gap: var(--s-xl); }
+  .top-in { gap: var(--s-xl); }
+}
+@media (max-width: 1100px) {
+  .fixes, .stats { grid-template-columns: repeat(2, 1fr); }
+  .fixes li:nth-child(3), .stat:nth-child(3) { padding-left: 0; border-left: 0; }
+  .cases { grid-template-columns: 1fr 1fr; }
+  .cases > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (max-width: 960px) {
+  :root { --d-xxl: 60px; --d-xl: 48px; --d-lg: 40px; }
+  .section { padding-block: 96px; }
+  #fix, #how { min-height: 0; }
+  .apply-grid { grid-template-columns: 1fr; gap: var(--s-huge); }
+  .apply-copy { position: static; }
+  .steps { grid-template-columns: 1fr; }
+  .steps li + li { padding-left: 0; border-left: 0; }
+  .steps li { grid-template-columns: 96px 1fr; column-gap: var(--s-xl); padding-right: 0; }
+  .steps li .step-n { grid-row: span 2; }
+}
+@media (max-width: 767px) {
+  :root { --d-xxl: 48px; --d-xl: 40px; --d-lg: 36px; --gutter-l: max(20px, env(safe-area-inset-left, 0px)); --gutter-r: max(20px, env(safe-area-inset-right, 0px)); }
+  .top-in { height: 72px; }
+  .hero { margin-top: -72px; padding-block: 96px 80px; }
+  .nav, .top-in .tg-icon { display: none; }
+  .top-cta { margin-left: auto; }
+  .menu-btn { display: block; margin-left: 0; }
+  .mobile-nav { display: flex; flex-direction: column; position: fixed; inset: 72px 0 0 0; z-index: 30; padding: var(--s-xs) var(--gutter-r) calc(var(--s-xl) + env(safe-area-inset-bottom, 0px)) var(--gutter-l); background: var(--bg); border-top: 1px solid #1a1a1d; overflow-y: auto; opacity: 0; visibility: hidden; transition: opacity 0.3s var(--ease), visibility 0.3s; }
+  .mobile-nav a:not(.btn) { display: flex; align-items: center; min-height: 64px; border-bottom: 1px solid #1a1a1d; font-family: var(--display); font-size: 28px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; transform: translateY(8px); opacity: 0; transition: transform 0.45s var(--ease), opacity 0.45s var(--ease); }
+  .mobile-nav a.active { color: var(--dim); }
+  .mobile-nav .tg-menu { margin-top: auto; }
+  .mobile-nav .tg-menu + .btn { margin-top: var(--s-sm); }
+  .top.open { background: var(--bg); }
+  .top.open .mobile-nav { opacity: 1; visibility: visible; }
+  .top.open .mobile-nav a:not(.btn) { transform: none; opacity: 1; }
+  .top.open .mobile-nav a:nth-child(2) { transition-delay: 0.04s; }
+  .top.open .mobile-nav a:nth-child(3) { transition-delay: 0.08s; }
+  .top.open .mobile-nav a:nth-child(4) { transition-delay: 0.12s; }
+  .top.open .mobile-nav a:nth-child(5) { transition-delay: 0.16s; }
+  .fixes, .stats, .cases, .row-2 { grid-template-columns: 1fr; }
+  .fixes li, .fixes li + li, .stat, .stat + .stat { padding-left: 0; padding-right: 0; border-left: 0; }
+  .cases > :last-child:nth-child(odd) { grid-column: auto; }
+  .sol { font-size: 24px; }
+  .faq summary { font-size: 19px; }
+  .form { padding: var(--s-xl); }
+  .foot-in { grid-template-columns: 1fr; gap: var(--s-md); }
+  .dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; display: flex; gap: var(--s-xs); padding: var(--s-sm) var(--gutter-r) calc(var(--s-sm) + env(safe-area-inset-bottom, 0px)) var(--gutter-l); background: var(--bg); border-top: 1px solid #1a1a1d; transform: translateY(110%); transition: transform 0.45s var(--ease); }
+  .dock.show { transform: none; }
+  .dock .btn-block { flex: 1; width: auto; }
+  .dock .tg-icon { display: inline-flex; width: 50px; flex: none; border-color: var(--hair); }
+}
+@media (max-width: 599px) {
+  :root { --d-xxl: 40px; --d-xl: 34px; --d-lg: 32px; }
+  .top-cta { display: none; }
+  .menu-btn { margin-left: auto; }
+  .steps li { grid-template-columns: 64px 1fr; column-gap: var(--s-md); }
+  .cta-row, .cta-row .btn { width: 100%; }
+  .platforms { gap: var(--s-xs) var(--s-xl); }
+}
+
+/* reduced motion: one still frame, everything visible */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+  .motion .rv, .motion .kicker, .motion .lede, .motion .cta-row, .motion .platforms, .motion .scroll-cue, .logo { opacity: 1; transform: none; }
+  h1.split .w > span { transform: none; }
+  .logo-trace { display: none; }
+  .bar i { transform: none; }
+  .bar-v { opacity: 1; }
+}
+
+
+.top { top: env(safe-area-inset-top, 0px); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 25; background: var(--bg); }
+body { background: var(--bg); }
+
+</style>
   </head>
   <body>
-    <div class="wrap">
-      <header>
-        <a class="brand" href="/"><b>△</b>RED TRIANGLE <span>SOLUTIONS</span></a>
-        <a class="signin" href="https://app.redtrianglesolution.com/">Team sign-in</a>
-      </header>
+
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="top">
+      <div class="wrap top-in">
+        <a class="brand" href="/" aria-label="Red Triangle Solutions home">
+          <svg class="mark" viewBox="0 0 120 100" aria-hidden="true"><path d="M0 100 L120 100 L72 20 L45 66 L57 66 L47 83 L74 60 L63 60 L70.5 47 L93 86.5 L26 86.5 L37.5 65 L58 31 L58 0 Z" /></svg>
+          <span>RTS</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#fix">Why us</a>
+          <a href="#results" data-proof-link>Results</a>
+          <a href="#reviews" data-proof-link>Reviews</a>
+          <a href="#how">How it works</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a class="btn btn-sm btn-ghost btn-tg tg-icon" href="https://t.me/redtrianglesolutions" target="_blank" rel="noopener" aria-label="Message RTS on Telegram"><svg class="tg-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+        <a class="btn btn-sm top-cta" href="#apply">Book a call</a>
+        <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+        <a href="#fix">Why us</a>
+        <a href="#results" data-proof-link>Results</a>
+        <a href="#reviews" data-proof-link>Reviews</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-block btn-ghost btn-tg tg-menu" href="https://t.me/redtrianglesolutions" target="_blank" rel="noopener"><svg class="tg-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Telegram @redtrianglesolutions</a>
+        <a class="btn btn-block" href="#apply">Book a call</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- ============ HERO ============ -->
       <section class="hero">
-        <p class="kicker">Chat operations</p>
-        <h1>Trained chat teams for creators and agencies.</h1>
-        <p class="lead">Red Triangle Solutions runs the conversations so creators can focus on creating: operators trained in each creator’s voice and boundaries, shifts covered around the clock, and every chat reviewed for quality.</p>
-        <div class="cta">
-          <a class="btn red" href="https://apply.redtrianglesolution.com/">Join the team</a>
-          <a class="btn" href="https://app.redtrianglesolution.com/">Team sign-in</a>
+        <canvas class="space" aria-hidden="true"></canvas>
+        <div class="logo-scene" aria-hidden="true">
+          <div class="logo-float">
+            <svg class="logo" viewBox="-12 -12 144 124">
+              <path class="logo-fill" d="M0 100 L120 100 L72 20 L45 66 L57 66 L47 83 L74 60 L63 60 L70.5 47 L93 86.5 L26 86.5 L37.5 65 L58 31 L58 0 Z" />
+              <path class="logo-trace" pathLength="1000" d="M0 100 L120 100 L72 20 L45 66 L57 66 L47 83 L74 60 L63 60 L70.5 47 L93 86.5 L26 86.5 L37.5 65 L58 31 L58 0 Z" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="wrap hero-copy">
+          <p class="kicker">Chatting agency · OnlyFans · Fansly · Fanvue</p>
+          <h1>We run your DMs.<br /><em>You get paid.</em></h1>
+          <p class="lede">For creators and agencies who want more sales per fan without running a chat team.</p>
+          <div class="cta-row">
+            <a class="btn" href="#apply">Book a call</a>
+            <a class="text-link tg-link" href="https://t.me/redtrianglesolutions" target="_blank" rel="noopener"><svg class="tg-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Or message @redtrianglesolutions</a>
+          </div>
+          <ul class="platforms" aria-label="Platforms we chat on">
+            <li class="pf pf-of">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 4.003h-4.015c-3.45 0-5.3.197-6.748 1.957a7.996 7.996 0 1 0 2.103 9.211c3.182-.231 5.39-2.134 6.085-5.173 0 0-2.399.585-4.43 0 4.018-.777 6.333-3.037 7.005-5.995zM5.61 11.999A2.391 2.391 0 0 1 9.28 9.97a2.966 2.966 0 0 1 2.998-2.528h.008c-.92 1.778-1.407 3.352-1.998 5.263A2.392 2.392 0 0 1 5.61 12Zm2.386-7.996a7.996 7.996 0 1 0 7.996 7.996 7.996 7.996 0 0 0-7.996-7.996Zm0 10.394A2.399 2.399 0 1 1 10.395 12a2.396 2.396 0 0 1-2.399 2.398Z"/></svg>
+              <span>OnlyFans</span>
+            </li>
+            <li class="pf"><span>Fansly</span></li>
+            <li class="pf"><span>Fanvue</span></li>
+          </ul>
+        </div>
+        <a class="scroll-cue" href="#fix" aria-label="Scroll to why us"><span></span></a>
+      </section>
+
+      <!-- ============ WHY US ============ -->
+      <section class="section" id="fix">
+        <div class="wrap">
+          <div class="head">
+            <p class="eyebrow">Why us</p>
+            <h2>What usually goes wrong. What we do instead.</h2>
+          </div>
+          <ol class="fixes">
+            <li><span class="n">01</span><p class="prob">Chatters sound like bots</p><p class="sol">Real chatters, trained on your voice.</p></li>
+            <li><span class="n">02</span><p class="prob">Fans forgotten every shift</p><p class="sol">Notes on every fan, passed shift to shift.</p></li>
+            <li><span class="n">03</span><p class="prob">Customs paid, never sent</p><p class="sol">Every order tracked until it's delivered.</p></li>
+            <li><span class="n">04</span><p class="prob">No idea what you made</p><p class="sol">Weekly numbers that match your payouts.</p></li>
+          </ol>
         </div>
       </section>
-      <section class="grid" aria-label="How we work">
-        <div><h2>Creator-approved voice</h2><p>Every operator learns the creator’s tone, limits and fans before the first shift.</p></div>
-        <div><h2>Covered around the clock</h2><p>Planned shifts with relief, so no conversation waits.</p></div>
-        <div><h2>Reviewed, not guessed</h2><p>Quality checks and coaching on real chats, every week.</p></div>
+
+      <!-- ============ RESULTS ============ -->
+      <section class="section" id="results" hidden>
+        <div class="wrap">
+          <div class="head">
+            <p class="eyebrow">Results</p>
+            <h2>Numbers from our accounts</h2>
+            <p class="demo-flag" hidden>Example data. Replace with real numbers before launch.</p>
+          </div>
+          <div class="stats" id="stats"></div>
+          <div class="cases" id="cases"></div>
+          <p class="fine" id="cases-note"></p>
+        </div>
       </section>
-      <section class="join">
-        <div><h2>Want to work with us?</h2><p>Remote chat operator roles. Weekly or bi-weekly payout.</p></div>
-        <a class="btn red" href="https://apply.redtrianglesolution.com/">Apply now</a>
+
+      <!-- ============ REVIEWS ============ -->
+      <section class="section" id="reviews" hidden>
+        <div class="wrap">
+          <div class="head">
+            <p class="eyebrow">Reviews</p>
+            <h2>What clients say</h2>
+            <p class="demo-flag" hidden>Example quotes. Replace with real, approved quotes before launch.</p>
+          </div>
+        </div>
+        <div class="quotes" id="quotes"></div>
       </section>
-      <footer><span>△ Red Triangle Solutions</span><span>© 2026</span></footer>
-    </div>
+
+      <!-- ============ HOW ============ -->
+      <section class="section" id="how">
+        <div class="wrap">
+          <div class="head">
+            <p class="eyebrow">How it works</p>
+            <h2>Three steps to live</h2>
+          </div>
+          <ol class="steps">
+            <li><span class="step-n">1</span><h3>Call</h3><p>We look at your account and tell you what we'd change.</p></li>
+            <li><span class="step-n">2</span><h3>Setup</h3><p>We learn your voice, prices and limits. You approve it.</p></li>
+            <li><span class="step-n">3</span><h3>Live</h3><p>Our chatters take over. You get the numbers every week.</p></li>
+          </ol>
+          <ul class="rules" aria-label="Our rules">
+            <li>You keep the account</li>
+            <li>You keep the payouts</li>
+            <li>You approve what's sold</li>
+            <li>No fake meetups, no scams</li>
+            <li>Verified 18+ only</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section class="section" id="faq">
+        <div class="wrap faq-wrap">
+          <div class="head">
+            <p class="eyebrow">FAQ</p>
+            <h2>Questions</h2>
+          </div>
+          <div class="faq">
+            <details><summary>How do you charge?</summary><p>A cut of your net sales. The rate depends on your size, and you get it in writing before we start.</p></details>
+            <details><summary>Which platforms?</summary><p>OnlyFans, Fansly and Fanvue. On something else? Ask.</p></details>
+            <details><summary>What hours do you cover?</summary><p>We staff the hours your fans spend. We don't promise hours we can't staff.</p></details>
+            <details><summary>Do I lose control of my account?</summary><p>No. You own the account and the payouts, and you approve what we sell.</p></details>
+            <details><summary>Do you guarantee numbers?</summary><p>No. Nobody can before they've seen your account. We start with a trial and you judge the results.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FORM ============ -->
+      <section id="apply" class="section apply">
+        <div class="wrap apply-grid">
+          <div class="apply-copy">
+            <p class="eyebrow">Book a call</p>
+            <h2>Let's talk numbers</h2>
+            <p class="sub">2 minutes. We reply on Telegram or email.</p>
+            <a class="btn btn-ghost btn-tg tg-apply" href="https://t.me/redtrianglesolutions" target="_blank" rel="noopener"><svg class="tg-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>@redtrianglesolutions</a>
+            <p class="small">Rather message than fill a form? Hit us on Telegram.<br />Don't send logins or fan data here.</p>
+          </div>
+
+          <form id="lead-form" class="form" novalidate>
+            <div class="row-2">
+              <label class="field"><span>Name *</span><input name="name" autocomplete="name" maxlength="100" required /><small class="err" data-for="name"></small></label>
+              <label class="field"><span>You are *</span>
+                <select name="role" required><option value="">Select…</option><option value="agency">An agency</option><option value="creator">A creator</option><option value="other">Other</option></select>
+                <small class="err" data-for="role"></small></label>
+            </div>
+            <label class="field"><span>Agency / brand <i data-company-hint>(agencies only)</i></span><input name="company" autocomplete="organization" maxlength="120" /><small class="err" data-for="company"></small></label>
+            <div class="row-2">
+              <label class="field"><span>Telegram</span><input name="telegram" placeholder="@username" maxlength="64" autocapitalize="off" spellcheck="false" /><small class="err" data-for="telegram"></small></label>
+              <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" maxlength="160" inputmode="email" /><small class="err" data-for="email"></small></label>
+            </div>
+            <p class="hint">One is enough.</p>
+            <div class="row-2">
+              <label class="field"><span>Creators *</span>
+                <select name="creators" required><option value="">Select…</option><option value="1">1</option><option value="2-5">2–5</option><option value="6-15">6–15</option><option value="16+">16+</option></select>
+                <small class="err" data-for="creators"></small></label>
+              <label class="field"><span>Net sales / month *</span>
+                <select name="sales" required><option value="">Select…</option><option value="<10k">Under $10k</option><option value="10-50k">$10k–50k</option><option value="50-150k">$50k–150k</option><option value="150k+">$150k+</option><option value="undisclosed">Rather not say</option></select>
+                <small class="err" data-for="sales"></small></label>
+            </div>
+            <div class="row-2">
+              <label class="field"><span>Who chats now?</span>
+                <select name="setup"><option value="">Select…</option><option value="inhouse">Our own team</option><option value="agency">Another agency</option><option value="self">The creator</option><option value="none">Nobody</option></select></label>
+              <label class="field"><span>Start *</span>
+                <select name="timeline" required><option value="">Select…</option><option value="2w">Within 2 weeks</option><option value="month">This month</option><option value="quarter">1–3 months</option><option value="exploring">Just looking</option></select>
+                <small class="err" data-for="timeline"></small></label>
+            </div>
+            <input type="hidden" name="goal" value="" />
+            <label class="field"><span>Referred by</span><input name="referral" maxlength="120" placeholder="Who sent you?" /></label>
+            <label class="field"><span>Anything else?</span><textarea name="notes" rows="3" maxlength="2000" placeholder="Platforms, niche, what's not working…"></textarea></label>
+            <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off" /></label>
+            <label class="check"><input type="checkbox" name="consent" required /><span>Every creator involved is a verified adult (18+) who owns their account. *</span></label>
+            <small class="err" data-for="consent"></small>
+            <button class="btn btn-block" type="submit">Book a call</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <div id="lead-done" class="done" hidden tabindex="-1">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="4"/><path d="m20 33 8 8 16-18" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Got it</h3>
+            <p>We'll message you to set up the call.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="dock" aria-hidden="true"><a class="btn btn-block" href="#apply" tabindex="-1">Book a call</a><a class="btn btn-ghost btn-tg tg-icon" href="https://t.me/redtrianglesolutions" target="_blank" rel="noopener" tabindex="-1" aria-label="Telegram"><svg class="tg-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a></div>
+
+    <footer class="foot">
+      <div class="wrap foot-in">
+        <a class="brand" href="/">
+          <svg class="mark" viewBox="0 0 120 100" aria-hidden="true"><path d="M0 100 L120 100 L72 20 L45 66 L57 66 L47 83 L74 60 L63 60 L70.5 47 L93 86.5 L26 86.5 L37.5 65 L58 31 L58 0 Z" /></svg>
+          <span>Red Triangle Solutions</span>
+        </a>
+        <p>Chatting for verified 18+ creators. OnlyFans, Fansly and Fanvue are trademarks of their owners. We're not affiliated with them.</p>
+        <nav class="foot-links" aria-label="More"><a href="https://apply.redtrianglesolution.com/">Work with us</a><a href="https://app.redtrianglesolution.com/">Team sign-in</a></nav>
+        <a class="foot-tg" href="https://t.me/redtrianglesolutions" target="_blank" rel="noopener"><svg class="tg-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>@redtrianglesolutions</a>
+        <p class="copy">© <span data-year>2026</span> RTS</p>
+      </div>
+    </footer>
+  
+<script type="module">
+
+// Hero starfield: black space, slow 3D drift, a short warp on load. Stars follow the
+// cursor with depth parallax; stars near it are pushed aside and brighten. White and
+// cool-white only, no glow. Runs only while the hero is on screen;
+// a still frame under reduced motion.
+const canvas = document.querySelector("canvas.space");
+const host = canvas?.parentElement;
+const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+if (canvas && host && canvas.getContext) {
+  const ctx = canvas.getContext("2d");
+  let w = 0, h = 0, dpr = 1, stars = [], dust = [], raf = 0, last = 0, visible = true;
+  let boost = reduce.matches ? 0 : 0.028; // short intro warp
+  const m = { x: 0, y: 0, tx: 0, ty: 0, px: -1e4, py: -1e4, on: false, glow: 0 };
+  let nextShooter = 5000, shooters = [];
+  const rand = (a, b) => a + Math.random() * (b - a);
+  const TINTS = ["255,255,255", "255,255,255", "255,255,255", "240,240,250", "220,225,245"];
+
+  function spawn(s, fresh) {
+    s.x = rand(-1, 1);
+    s.y = rand(-1, 1);
+    s.z = fresh ? rand(0.08, 1) : 1;
+    s.t = TINTS[(Math.random() * TINTS.length) | 0];
+    s.r = rand(0.5, 1.3);
+    return s;
+  }
+
+  function resize() {
+    const r = host.getBoundingClientRect();
+    dpr = Math.min(devicePixelRatio || 1, 1.5);
+    w = r.width;
+    h = r.height;
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.round(Math.min(420, Math.max(150, (w * h) / 3000)));
+    stars = Array.from({ length: n }, () => spawn({}, true));
+    // faint distant dust: fixed points with their own slow twinkle
+    dust = Array.from({ length: Math.round((w * h) / 1500) }, () => ({
+      x: Math.random() * w, y: Math.random() * h, a: rand(0.05, 0.35), p: rand(0, 6.28), d: rand(0.2, 1),
+    }));
+    if (reduce.matches) frame(performance.now(), true);
+  }
+
+  function frame(t, still = false) {
+    const dt = still ? 16 : Math.min(48, t - (last || t));
+    last = t;
+    ctx.clearRect(0, 0, w, h);
+
+    m.x += (m.tx - m.x) * 0.06;
+    m.y += (m.ty - m.y) * 0.06;
+    m.glow += ((m.on ? 1 : 0) - m.glow) * 0.08;
+
+    // dust: parallax with the cursor, gentle twinkle
+    for (const d of dust) {
+      const tw = still ? 1 : 0.6 + 0.4 * Math.sin(t / 900 + d.p);
+      ctx.fillStyle = `rgba(255,255,255,${d.a * tw})`;
+      ctx.fillRect(d.x - m.x * 14 * d.d, d.y - m.y * 10 * d.d, 1, 1);
+    }
+
+    if (!still) boost *= Math.pow(0.955, dt / 16);
+    const speed = still ? 0 : (0.000035 + boost) * dt;
+    const cx = w / 2;
+    const cy = h * 0.4;
+    const f = Math.max(w, h) * 0.55;
+    const streak = boost > 0.003;
+    const R = 140; // cursor influence radius
+
+    for (const s of stars) {
+      s.z -= speed;
+      if (s.z <= 0.03) { spawn(s, false); continue; }
+      const depth = 1 - s.z;
+      // depth parallax: near stars swing further with the cursor
+      const ox = -m.x * 90 * depth;
+      const oy = -m.y * 60 * depth;
+      let sx = cx + (s.x / s.z) * f + ox;
+      let sy = cy + (s.y / s.z) * f + oy;
+      if (sx < -40 || sx > w + 40 || sy < -40 || sy > h + 40) { spawn(s, false); continue; }
+      let a = Math.min(1, depth * 1.35);
+      let size = s.r * (0.3 + depth * 1.6);
+      // cursor field: push away and brighten
+      if (m.glow > 0.01) {
+        const dx = sx - m.px, dy = sy - m.py, dist = Math.hypot(dx, dy);
+        if (dist < R && dist > 0.1) {
+          const k = (1 - dist / R) * m.glow;
+          sx += (dx / dist) * k * 28;
+          sy += (dy / dist) * k * 28;
+          a = Math.min(1, a + k * 0.8);
+          size *= 1 + k * 0.9;
+        }
+      }
+      if (streak) {
+        const pz = Math.min(1, s.z + speed * 7);
+        ctx.strokeStyle = `rgba(${s.t},${a})`;
+        ctx.lineWidth = size;
+        ctx.beginPath();
+        ctx.moveTo(cx + (s.x / pz) * f + ox, cy + (s.y / pz) * f + oy);
+        ctx.lineTo(sx, sy);
+        ctx.stroke();
+      } else {
+        ctx.fillStyle = `rgba(${s.t},${a})`;
+        ctx.beginPath();
+        ctx.arc(sx, sy, size, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    // a rare shooting star
+    if (!still) {
+      nextShooter -= dt;
+      if (nextShooter <= 0) {
+        const L = Math.random() < 0.5;
+        shooters.push({ x: L ? rand(0, 0.4) * w : rand(0.6, 1) * w, y: rand(0, 0.3) * h, vx: (L ? 1 : -1) * rand(0.8, 1.2), vy: rand(0.3, 0.5), life: 0, max: rand(700, 1000) });
+        nextShooter = rand(6000, 11000);
+      }
+    }
+    for (let i = shooters.length - 1; i >= 0; i--) {
+      const sh = shooters[i];
+      sh.life += dt;
+      sh.x += sh.vx * dt;
+      sh.y += sh.vy * dt;
+      const p = sh.life / sh.max;
+      if (p >= 1) { shooters.splice(i, 1); continue; }
+      const al = Math.sin(p * Math.PI) * 0.8;
+      const n = Math.hypot(sh.vx, sh.vy);
+      const g = ctx.createLinearGradient(sh.x, sh.y, sh.x - (sh.vx / n) * 160, sh.y - (sh.vy / n) * 160);
+      g.addColorStop(0, `rgba(255,255,255,${al})`);
+      g.addColorStop(1, "rgba(255,255,255,0)");
+      ctx.strokeStyle = g;
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(sh.x, sh.y);
+      ctx.lineTo(sh.x - (sh.vx / n) * 160, sh.y - (sh.vy / n) * 160);
+      ctx.stroke();
+    }
+  }
+
+  const loop = (t) => { frame(t); raf = requestAnimationFrame(loop); };
+  const start = () => { if (!raf && visible && !reduce.matches && !document.hidden) { last = 0; raf = requestAnimationFrame(loop); } };
+  const stop = () => { cancelAnimationFrame(raf); raf = 0; };
+
+  new ResizeObserver(() => { resize(); if (!raf) frame(performance.now(), true); }).observe(host);
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; visible ? start() : stop(); }).observe(host);
+  document.addEventListener("visibilitychange", () => (document.hidden ? stop() : start()));
+  reduce.addEventListener("change", () => (reduce.matches ? (stop(), frame(performance.now(), true)) : start()));
+
+  const track = (e) => {
+    const r = canvas.getBoundingClientRect();
+    m.px = e.clientX - r.left;
+    m.py = e.clientY - r.top;
+    m.tx = m.px / r.width - 0.5;
+    m.ty = m.py / r.height - 0.5;
+    m.on = true;
+  };
+  host.addEventListener("pointermove", track, { passive: true });
+  host.addEventListener("pointerdown", track, { passive: true });
+  host.addEventListener("pointerleave", () => { m.on = false; m.tx = 0; m.ty = 0; });
+  host.addEventListener("touchend", () => { m.on = false; }, { passive: true });
+
+  window.rtsWarp = (amount = 0.03) => { if (!reduce.matches) boost = Math.max(boost, amount); };
+
+  resize();
+  start();
+}
+
+</script>
+<script type="module">
+// Inquiries go to the RTS backend (Apps Script, doPost action "inquiry"), which saves
+// them to the "Inquiries" tab and tells the partners on Telegram.
+const API = "https://script.google.com/macros/s/AKfycbxVy80vfISuRcqV4wrgz3cME7Ysj1K28PMk6PBjKolTzUuH4zlHD-6Q5UysqTm5XrJT/exec";
+
+// Lead form: client-side checks mirror server validation; server is authoritative.
+const form = document.getElementById("lead-form");
+const done = document.getElementById("lead-done");
+const statusEl = form?.querySelector(".form-status");
+const year = document.querySelector("[data-year]");
+if (year) year.textContent = String(new Date().getFullYear());
+
+// Capture attribution once per visit so it survives in-page navigation.
+const params = new URLSearchParams(location.search);
+const meta = {
+  utm_source: params.get("utm_source") || "",
+  utm_medium: params.get("utm_medium") || "",
+  utm_campaign: params.get("utm_campaign") || "",
+  referrer: document.referrer && !document.referrer.startsWith(location.origin) ? document.referrer : "",
+  landing: location.pathname + location.search,
+};
+const ref = params.get("ref");
+
+function setErrors(errors = {}) {
+  form.querySelectorAll(".err").forEach((el) => {
+    const key = el.dataset.for;
+    el.textContent = errors[key] || "";
+    const input = form.elements[key];
+    if (input && input.classList) {
+      input.classList.toggle("invalid", Boolean(errors[key]));
+      input.setAttribute("aria-invalid", errors[key] ? "true" : "false");
+    }
+  });
+}
+
+function localCheck(d) {
+  const e = {};
+  if (d.name.trim().length < 2) e.name = "Enter your name.";
+  if (!d.role) e.role = "Choose the option that describes you.";
+  if (d.role === "agency" && d.company.trim().length < 2) e.company = "Enter your agency name.";
+  if (!d.email.trim() && !d.telegram.trim()) e.email = "Give an email or a Telegram handle.";
+  else if (d.email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email.trim())) e.email = "That email doesn't look right.";
+  if (d.telegram && !/^@?[A-Za-z0-9_]{4,32}$/.test(d.telegram.trim())) e.telegram = "Use your @username (5–32 letters, numbers or _).";
+  if (!d.creators) e.creators = "Choose how many creators.";
+  if (!d.sales) e.sales = "Choose a range, or ‘Prefer not to say’.";
+  if (!d.timeline) e.timeline = "Choose a timeline.";
+  if (!d.consent) e.consent = "We only work with verified adult creators who own their accounts.";
+  return e;
+}
+
+if (form) {
+  if (ref && form.elements.referral && !form.elements.referral.value) form.elements.referral.value = ref.slice(0, 120);
+
+  const hint = form.querySelector("[data-company-hint]");
+  form.elements.role.addEventListener("change", (ev) => {
+    hint.textContent = ev.target.value === "agency" ? "*" : "(optional)";
+  });
+
+  form.addEventListener("input", (ev) => {
+    const el = ev.target;
+    if (el.classList?.contains("invalid")) {
+      el.classList.remove("invalid");
+      const msg = form.querySelector(`.err[data-for="${el.name}"]`);
+      if (msg) msg.textContent = "";
+    }
+  });
+
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const fd = new FormData(form);
+    const data = Object.fromEntries(["name", "role", "company", "email", "telegram", "creators", "sales", "setup", "goal", "timeline", "referral", "notes", "website"].map((k) => [k, String(fd.get(k) || "")]));
+    data.consent = form.elements.consent.checked;
+
+    const errors = localCheck(data);
+    setErrors(errors);
+    if (Object.keys(errors).length) {
+      statusEl.textContent = "Check the highlighted fields.";
+      statusEl.classList.add("bad");
+      form.querySelector(".invalid")?.focus();
+      return;
+    }
+
+    const btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    statusEl.classList.remove("bad");
+    statusEl.textContent = "Sending…";
+    try {
+      // text/plain keeps this a simple request (no CORS preflight, which Apps Script can't answer).
+      const res = await fetch(API, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ action: "inquiry", payload: { ...data, meta } }),
+      });
+      const body = await res.json().catch(() => ({}));
+      if (res.ok && body.ok) {
+        form.hidden = true;
+        done.hidden = false;
+        done.focus();
+        return;
+      }
+      if (body.errors) setErrors(body.errors);
+      statusEl.textContent = body.error || "Something went wrong. Please try again.";
+      statusEl.classList.add("bad");
+    } catch {
+      statusEl.textContent = "Network error. Check your connection and try again.";
+      statusEl.classList.add("bad");
+    } finally {
+      btn.disabled = false;
+    }
+  });
+}
+
+</script>
+<script type="module">
+// Results + reviews, rendered from data/proof.json. Sections stay hidden until real
+// entries exist (real, approved numbers and quotes only).
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const demoAllowed =
+  ["localhost", "127.0.0.1"].includes(location.hostname) ||
+  new URLSearchParams(location.search).has("demo");
+
+const money = (n, compact = true) =>
+  new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", notation: compact ? "compact" : "standard", maximumFractionDigits: compact ? 1 : 0 }).format(n);
+
+function fmt(stat, v) {
+  if (stat.format === "currency") return money(v);
+  const d = stat.decimals ?? 0;
+  return `${stat.prefix ?? ""}${v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d })}${stat.suffix ?? ""}`;
+}
+
+function el(tag, cls, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  return n;
+}
+
+const PF_CLASS = { OnlyFans: "pf-of", Fansly: "pf-fansly", Fanvue: "pf-fanvue" };
+const pfPill = (name) => el("span", `pf-pill ${PF_CLASS[name] || ""}`, name);
+
+async function load() {
+  const get = async (u) => {
+    try {
+      const r = await fetch(u, { cache: "no-cache" });
+      return r.ok ? await r.json() : null;
+    } catch {
+      return null;
+    }
+  };
+  const real = await get("/data/proof.json");
+  const has = (d) => d && (d.stats?.length || d.cases?.length || d.testimonials?.length);
+  if (has(real)) return { data: real, demo: false };
+  if (!demoAllowed) return { data: null, demo: false };
+  const ex = await get("/data/proof.example.json");
+  return { data: has(ex) ? ex : null, demo: true };
+}
+
+function animateCount(node, stat) {
+  const target = Number(stat.value) || 0;
+  if (reduce) return (node.textContent = fmt(stat, target));
+  const t0 = performance.now();
+  const dur = 1400;
+  const tick = (t) => {
+    const p = Math.min(1, (t - t0) / dur);
+    const e = 1 - Math.pow(1 - p, 3);
+    const v = stat.decimals ? target * e : Math.round(target * e);
+    node.textContent = fmt(stat, v);
+    if (p < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+
+const io = new IntersectionObserver(
+  (entries) => {
+    for (const en of entries) {
+      if (!en.isIntersecting) continue;
+      const n = en.target;
+      n.classList.add("in");
+      if (n._stat) animateCount(n.querySelector("b"), n._stat);
+      io.unobserve(n);
+    }
+  },
+  { threshold: 0.25 },
+);
+
+function renderStats(stats) {
+  const box = document.getElementById("stats");
+  stats.forEach((s, i) => {
+    const card = el("div", "stat rv");
+    card.style.setProperty("--d", `${i * 90}ms`);
+    const b = el("b", "", fmt(s, reduce ? s.value : 0));
+    card.append(b, el("span", "", s.label));
+    card._stat = s;
+    box.append(card);
+    io.observe(card);
+  });
+}
+
+function renderCases(cases, demo) {
+  const box = document.getElementById("cases");
+  cases.forEach((c, i) => {
+    const card = el("article", "case rv");
+    card.style.setProperty("--d", `${i * 110}ms`);
+    const head = el("div", "case-head");
+    head.append(el("span", "case-tag", c.tag), pfPill(c.platform));
+    if (demo) head.append(el("span", "example", "Example"));
+
+    const growth = c.before > 0 ? Math.round(((c.after - c.before) / c.before) * 100) : null;
+    const big = el("div", "case-big");
+    big.append(el("b", "", money(c.after, false)), el("span", "", `${c.metric} now`));
+    if (growth !== null) big.append(el("em", "growth", `+${growth}%`));
+
+    const chart = el("div", "bars");
+    chart.setAttribute("role", "img");
+    chart.setAttribute("aria-label", `${c.metric}: ${(c.series || []).map((v, k) => `${c.labels?.[k] ?? ""} ${money(v)}`).join(", ")}`);
+    const max = Math.max(...(c.series || [c.after]));
+    (c.series || [c.before, c.after]).forEach((v, k, arr) => {
+      const col = el("div", "bar" + (k === arr.length - 1 ? " last" : ""));
+      col.style.setProperty("--h", (v / max).toFixed(3));
+      col.style.setProperty("--k", k);
+      const stack = el("div", "bar-col");
+      stack.append(el("span", "bar-v", money(v)), el("i"));
+      col.append(stack, el("span", "bar-l", c.labels?.[k] ?? ""));
+      chart.append(col);
+    });
+
+    const foot = el("p", "case-foot", `Was ${money(c.before, false)}/mo${c.source ? ` · Source: ${c.source}` : ""}`);
+    card.append(head, big, chart, foot);
+    box.append(card);
+    io.observe(card);
+  });
+}
+
+function renderQuotes(list, demo) {
+  const box = document.getElementById("quotes");
+  const make = (q) => {
+    const fig = el("figure", "quote");
+    const block = el("blockquote", "", q.quote);
+    const cap = el("figcaption");
+    const av = el("span", "avatar", (q.name || "?").trim().charAt(0).toUpperCase());
+    const who = el("span", "who-q");
+    who.append(el("b", "", q.name), el("span", "", q.role));
+    cap.append(av, who);
+    if (q.platform) cap.append(pfPill(q.platform));
+    fig.append(block, cap);
+    if (demo) fig.append(el("span", "example", "Example"));
+    return fig;
+  };
+  const track = el("div", "quotes-track");
+  const a = el("div", "quotes-set");
+  list.forEach((q) => a.append(make(q)));
+  track.append(a);
+  if (!reduce && list.length >= 3) {
+    const b = a.cloneNode(true);
+    b.setAttribute("aria-hidden", "true");
+    track.append(b);
+    track.classList.add("scrolling");
+    track.style.setProperty("--dur", `${Math.max(30, list.length * 9)}s`);
+  }
+  box.append(track);
+}
+
+const { data, demo } = await load();
+if (!data) {
+  document.querySelectorAll("[data-proof-link]").forEach((n) => n.remove());
+} else {
+  if (demo) {
+    document.documentElement.classList.add("proof-demo");
+    document.querySelectorAll(".demo-flag").forEach((n) => (n.hidden = false));
+  }
+  if (data.stats?.length || data.cases?.length) {
+    document.getElementById("results").hidden = false;
+    if (data.stats?.length) renderStats(data.stats);
+    if (data.cases?.length) renderCases(data.cases, demo);
+    if (data.note) document.getElementById("cases-note").textContent = data.note;
+  } else document.querySelectorAll('[data-proof-link][href="#results"]').forEach((n) => n.remove());
+  if (data.testimonials?.length) {
+    document.getElementById("reviews").hidden = false;
+    renderQuotes(data.testimonials, demo);
+  } else document.querySelectorAll('[data-proof-link][href="#reviews"]').forEach((n) => n.remove());
+}
+document.dispatchEvent(new CustomEvent("proof:ready"));
+
+</script>
+<script type="module">
+// Motion + navigation. The page is complete without it; reduced motion keeps it static.
+const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+const finePointer = matchMedia("(hover: hover) and (pointer: fine)");
+document.documentElement.classList.add("motion");
+
+/* ---------- header: scrolled state + mobile menu ---------- */
+const header = document.querySelector(".top");
+const menuBtn = document.querySelector(".menu-btn");
+const mobileNav = document.getElementById("mobile-nav");
+function setMenu(open) {
+  header.classList.toggle("open", open);
+  menuBtn.setAttribute("aria-expanded", String(open));
+  menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  document.body.classList.toggle("no-scroll", open);
+}
+menuBtn?.addEventListener("click", () => setMenu(!header.classList.contains("open")));
+mobileNav?.addEventListener("click", (e) => e.target.closest("a") && setMenu(false));
+addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && header.classList.contains("open")) {
+    setMenu(false);
+    menuBtn.focus();
+  }
+});
+matchMedia("(min-width: 901px)").addEventListener("change", (e) => e.matches && setMenu(false));
+const onScroll = () => header.classList.toggle("scrolled", scrollY > 8);
+addEventListener("scroll", onScroll, { passive: true });
+onScroll();
+
+/* ---------- scroll spy ---------- */
+let spy;
+function setupSpy() {
+  spy?.disconnect();
+  const links = [...document.querySelectorAll('.nav a[href^="#"], .mobile-nav a[href^="#"]:not(.btn)')];
+  spy = new IntersectionObserver(
+    (entries) => {
+      for (const en of entries) {
+        if (!en.isIntersecting) continue;
+        links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + en.target.id));
+      }
+    },
+    { rootMargin: "-45% 0px -50% 0px" },
+  );
+  new Set(links.map((a) => a.getAttribute("href"))).forEach((h) => {
+    const t = document.querySelector(h);
+    if (t && !t.hidden) spy.observe(t);
+  });
+}
+
+/* ---------- mobile dock: after the hero, hidden at the form ---------- */
+const dock = document.querySelector(".dock");
+let pastHero = false;
+let atForm = false;
+const syncDock = () => dock?.classList.toggle("show", pastHero && !atForm);
+new IntersectionObserver(([e]) => ((pastHero = !e.isIntersecting), syncDock()), { rootMargin: "-40% 0px 0px 0px" }).observe(document.querySelector(".hero-copy"));
+new IntersectionObserver(([e]) => ((atForm = e.isIntersecting), syncDock()), { rootMargin: "0px 0px -15% 0px" }).observe(document.getElementById("apply"));
+
+/* ---------- headline: words rise in ---------- */
+const h1 = document.querySelector(".hero h1");
+if (h1) {
+  h1.setAttribute("aria-label", h1.textContent.replace(/\s+/g, " ").trim());
+  let i = 0;
+  const walk = (node) => {
+    for (const child of [...node.childNodes]) {
+      if (child.nodeType !== Node.TEXT_NODE) {
+        walk(child);
+        continue;
+      }
+      const frag = document.createDocumentFragment();
+      for (const part of child.textContent.split(/([ \t\n]+)/)) {
+        if (!part) continue;
+        if (/^[ \t\n]+$/.test(part)) {
+          frag.append(" ");
+          continue;
+        }
+        const w = document.createElement("span");
+        w.className = "w";
+        w.setAttribute("aria-hidden", "true");
+        const inner = document.createElement("span");
+        inner.textContent = part;
+        inner.style.setProperty("--i", i++);
+        w.append(inner);
+        frag.append(w);
+      }
+      child.replaceWith(frag);
+    }
+  };
+  walk(h1);
+  h1.classList.add("split");
+}
+
+/* ---------- scroll reveals ---------- */
+const revealIO = new IntersectionObserver(
+  (entries) => {
+    for (const en of entries) {
+      if (!en.isIntersecting) continue;
+      en.target.classList.add("in");
+      revealIO.unobserve(en.target);
+    }
+  },
+  { rootMargin: "0px 0px -8% 0px", threshold: 0.1 },
+);
+function setupReveals() {
+  const groups = [
+    [".head", 0],
+    [".steps li", 120],
+    [".fixes li", 90],
+    [".rules li", 60],
+    [".faq details", 50],
+    [".apply-copy, .form", 100],
+    [".quotes", 0],
+  ];
+  for (const [sel, step] of groups) {
+    document.querySelectorAll(sel).forEach((n) => {
+      if (n.classList.contains("rv") || n.closest("[hidden]")) return;
+      const sibs = [...n.parentElement.children].filter((c) => c.matches(sel));
+      n.classList.add("rv");
+      n.style.setProperty("--d", `${Math.max(0, sibs.indexOf(n)) * step}ms`);
+      revealIO.observe(n);
+    });
+  }
+}
+
+/* ---------- logo: tilts toward the pointer, drifts back as you scroll ---------- */
+const scene = document.querySelector(".logo-scene");
+if (scene && !reduce.matches) {
+  let rx = 0, ry = 0, tx = 0, ty = 0, sy = 0, raf = 0;
+  const apply = () => {
+    rx += (tx - rx) * 0.08;
+    ry += (ty - ry) * 0.08;
+    const p = Math.min(1, sy / (innerHeight * 0.9));
+    scene.style.setProperty("--rx", `${rx.toFixed(2)}deg`);
+    scene.style.setProperty("--ry", `${ry.toFixed(2)}deg`);
+    scene.style.setProperty("--sp", p.toFixed(3));
+    raf = Math.abs(tx - rx) + Math.abs(ty - ry) > 0.05 ? requestAnimationFrame(apply) : 0;
+  };
+  const kick = () => raf || (raf = requestAnimationFrame(apply));
+  if (finePointer.matches) {
+    addEventListener("pointermove", (e) => {
+      ty = (e.clientX / innerWidth - 0.5) * 22;
+      tx = -(e.clientY / innerHeight - 0.5) * 16;
+      kick();
+    }, { passive: true });
+  }
+  addEventListener("scroll", () => { sy = scrollY; kick(); }, { passive: true });
+}
+
+/* ---------- spotlight on fix cards ---------- */
+if (finePointer.matches) {
+  document.querySelectorAll(".fixes li, .steps li").forEach((n) => {
+    n.classList.add("spot");
+    n.addEventListener("pointermove", (e) => {
+      const r = n.getBoundingClientRect();
+      n.style.setProperty("--mx", `${e.clientX - r.left}px`);
+      n.style.setProperty("--my", `${e.clientY - r.top}px`);
+    });
+  });
+}
+
+setupReveals();
+setupSpy();
+document.addEventListener("proof:ready", () => {
+  setupReveals();
+  setupSpy();
+});
+
+</script>
+
   </body>
 </html>
