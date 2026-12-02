@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#181818" />
+    <title>Red Triangle Solutions</title>
+    <meta name="description" content="Red Triangle Solutions: trained chat teams for creators and agencies, covered around the clock." />
+    <link rel="icon" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+    <style>
+      :root { --bg: #181818; --panel: #1d1d1d; --line: #303030; --muted: #969696; --text: #fff; --red: #da291c; }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, -apple-system, system-ui, sans-serif; }
+      a { color: inherit; }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+      header { display: flex; justify-content: space-between; align-items: center; padding: 26px 0; border-bottom: 1px solid var(--line); }
+      .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 2.4px; font-size: 13px; text-decoration: none; }
+      .brand b { color: var(--red); font-size: 20px; }
+      .brand span { color: var(--muted); font-weight: 500; }
+      .signin { font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; text-decoration: none; color: var(--muted); border: 1px solid var(--line); padding: 10px 14px; }
+      .signin:hover { color: #fff; border-color: var(--red); }
+      .hero { padding: 110px 0 90px; border-bottom: 1px solid var(--line); }
+      .kicker { font-size: 11px; letter-spacing: 2.4px; text-transform: uppercase; color: var(--red); font-weight: 600; margin: 0 0 22px; }
+      h1 { font-size: clamp(38px, 7vw, 76px); line-height: 1.02; letter-spacing: -0.03em; margin: 0 0 26px; max-width: 14ch; }
+      .lead { font-size: clamp(16px, 2vw, 19px); line-height: 1.6; color: #cfcfcf; max-width: 46ch; margin: 0 0 38px; }
+      .cta { display: flex; gap: 12px; flex-wrap: wrap; }
+      .btn { display: inline-block; padding: 15px 22px; font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; text-decoration: none; border: 1px solid var(--line); }
+      .btn.red { background: var(--red); border-color: var(--red); }
+      .btn.red:hover { background: #b01e0a; }
+      .btn:not(.red):hover { border-color: #fff; }
+      .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-bottom: 1px solid var(--line); }
+      .grid div { padding: 40px 28px 44px 0; }
+      .grid div + div { padding-left: 28px; border-left: 1px solid var(--line); }
+      .grid h2 { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; font-weight: 600; }
+      .grid p { margin: 0; font-size: 17px; line-height: 1.5; }
+      .join { padding: 70px 0; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+      .join h2 { font-size: clamp(24px, 3.4vw, 34px); margin: 0 0 8px; letter-spacing: -0.02em; }
+      .join p { margin: 0; color: var(--muted); }
+      footer { padding: 28px 0 40px; font-size: 11px; letter-spacing: 1.6px; text-transform: uppercase; color: #666; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+      @media (max-width: 720px) {
+        .hero { padding: 70px 0 60px; }
+        .grid { grid-template-columns: 1fr; }
+        .grid div, .grid div + div { padding: 28px 0; border-left: 0; }
+        .grid div + div { border-top: 1px solid var(--line); }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="/"><b>△</b>RED TRIANGLE <span>SOLUTIONS</span></a>
+        <a class="signin" href="https://app.redtrianglesolution.com/">Team sign-in</a>
+      </header>
+      <section class="hero">
+        <p class="kicker">Chat operations</p>
+        <h1>Trained chat teams for creators and agencies.</h1>
+        <p class="lead">Red Triangle Solutions runs the conversations so creators can focus on creating: operators trained in each creator’s voice and boundaries, shifts covered around the clock, and every chat reviewed for quality.</p>
+        <div class="cta">
+          <a class="btn red" href="https://apply.redtrianglesolution.com/">Join the team</a>
+          <a class="btn" href="https://app.redtrianglesolution.com/">Team sign-in</a>
+        </div>
+      </section>
+      <section class="grid" aria-label="How we work">
+        <div><h2>Creator-approved voice</h2><p>Every operator learns the creator’s tone, limits and fans before the first shift.</p></div>
+        <div><h2>Covered around the clock</h2><p>Planned shifts with relief, so no conversation waits.</p></div>
+        <div><h2>Reviewed, not guessed</h2><p>Quality checks and coaching on real chats, every week.</p></div>
+      </section>
+      <section class="join">
+        <div><h2>Want to work with us?</h2><p>Remote chat operator roles. Weekly or bi-weekly payout.</p></div>
+        <a class="btn red" href="https://apply.redtrianglesolution.com/">Apply now</a>
+      </section>
+      <footer><span>△ Red Triangle Solutions</span><span>© 2026</span></footer>
+    </div>
+  </body>
+</html>
