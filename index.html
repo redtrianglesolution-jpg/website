@@ -269,11 +269,11 @@ h1.split .w > span { display: inline-block; transform: translateY(105%); animati
 .foot { padding-block: var(--s-xxl); border-top: 1px solid #141417; font-size: 13px; color: var(--dim); }
 .foot-in { display: grid; grid-template-columns: auto 1fr auto auto auto; gap: var(--s-xxl); align-items: center; }
 .foot-links { display: flex; gap: var(--s-xl); font-size: 12px; font-weight: 600; letter-spacing: 0.96px; text-transform: uppercase; }
-.foot-links a { color: var(--text); text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 6px; }
+.foot-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text); text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 6px; }
 .foot-links a:hover { text-decoration-color: var(--text); }
 .foot .brand { color: var(--text); font-size: 14px; }
 .foot .mark { width: 24px; height: 20px; }
-.foot-tg { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.96px; text-transform: uppercase; color: var(--text); }
+.foot-tg { display: inline-flex; align-items: center; min-height: 44px; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.96px; text-transform: uppercase; color: var(--text); }
 .foot-tg .tg-ico { width: 16px; height: 16px; }
 .copy { font-size: 12px; letter-spacing: 0.96px; text-transform: uppercase; }
 
@@ -525,14 +525,14 @@ body { background: var(--bg); }
 
           <form id="lead-form" class="form" novalidate>
             <div class="row-2">
-              <label class="field"><span>Name *</span><input name="name" autocomplete="name" maxlength="100" required /><small class="err" data-for="name"></small></label>
+              <label class="field"><span>Name *</span><input name="name" autocomplete="name" autocapitalize="words" maxlength="100" required /><small class="err" data-for="name"></small></label>
               <label class="field"><span>You are *</span>
                 <select name="role" required><option value="">Select…</option><option value="agency">An agency</option><option value="creator">A creator</option><option value="other">Other</option></select>
                 <small class="err" data-for="role"></small></label>
             </div>
             <label class="field"><span>Agency / brand <i data-company-hint>(agencies only)</i></span><input name="company" autocomplete="organization" maxlength="120" /><small class="err" data-for="company"></small></label>
             <div class="row-2">
-              <label class="field"><span>Telegram</span><input name="telegram" placeholder="@username" maxlength="64" autocapitalize="off" spellcheck="false" /><small class="err" data-for="telegram"></small></label>
+              <label class="field"><span>Telegram</span><input name="telegram" placeholder="@username" maxlength="64" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" /><small class="err" data-for="telegram"></small></label>
               <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" maxlength="160" inputmode="email" /><small class="err" data-for="email"></small></label>
             </div>
             <p class="hint">One is enough.</p>
